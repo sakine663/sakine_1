@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-08T07:23:14.783251",
+  "last_update": "2026-12-08T19:49:57.629968",
   "total_channels": 12,
   "channels": [
     {
@@ -59,7 +59,7 @@
     },
     {
       "name": "trt-1",
-      "url": "https://ds.s6e1tss9e06100.help//trt1/tracks-v1a1/mono.m3u8",
+      "url": "https://tv-trt1.medya.trt.com.tr/master_720.m3u8",
       "group": "Spor"
     }
   ]
