@@ -1,5 +1,5 @@
 #EXTM3U
-# Guncelleme: 2026-12-20 05:42:01.749517
+# Guncelleme: 2026-12-20 11:50:24.821465
 # Toplam: 12
 
 #EXTINF:-1 tvg-name="beIN Sports 1" group-title="Spor",beIN Sports 1
@@ -36,5 +36,5 @@ https://ronaldo.magnitude.workers.dev/?url=https://ds.s421tsg2e06100.help//aspor
 https://ronaldo.magnitude.workers.dev/?url=https://ds.s421tsg2e06100.help//trtspor/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-name="trt-1" group-title="Spor",trt-1
-https://ronaldo.magnitude.workers.dev/?url=https://tv-trt1.medya.trt.com.tr/master_720.m3u8
+https://ronaldo.magnitude.workers.dev/?url=https://ds.s421tsg2e06100.help//trt1/tracks-v1a1/mono.m3u8
 
