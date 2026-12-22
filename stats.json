@@ -1,65 +1,65 @@
 {
-  "last_update": "2026-12-22T02:57:31.688745",
+  "last_update": "2026-12-22T10:00:39.331174",
   "total_channels": 12,
   "channels": [
     {
       "name": "beIN Sports 1",
-      "url": "https://ds.sms23tsg2e06105.help//beyins1/tracks-v1a1/mono.m3u8",
+      "url": "https://esraerol55.sms23tsg2e06105.help//beyins1/tracks-v1a1/mono.m3u8",
       "group": "Spor"
     },
     {
       "name": "beIN Sports 2",
-      "url": "https://ds.sms23tsg2e06105.help//b2/tracks-v1a1/mono.m3u8",
+      "url": "https://esraerol55.sms23tsg2e06105.help//b2/tracks-v1a1/mono.m3u8",
       "group": "Spor"
     },
     {
       "name": "beIN Sports 3",
-      "url": "https://ds.sms23tsg2e06105.help//b3/tracks-v1a1/mono.m3u8",
+      "url": "https://esraerol55.sms23tsg2e06105.help//b3/tracks-v1a1/mono.m3u8",
       "group": "Spor"
     },
     {
       "name": "beIN Sports 4",
-      "url": "https://ds.sms23tsg2e06105.help//b4/tracks-v1a1/mono.m3u8",
+      "url": "https://esraerol55.sms23tsg2e06105.help//b4/tracks-v1a1/mono.m3u8",
       "group": "Spor"
     },
     {
       "name": "beIN Sports 5",
-      "url": "https://ds.sms23tsg2e06105.help//b5/tracks-v1a1/mono.m3u8",
+      "url": "https://esraerol55.sms23tsg2e06105.help//b5/tracks-v1a1/mono.m3u8",
       "group": "Spor"
     },
     {
       "name": "beIN Sports Max 1",
-      "url": "https://ds.sms23tsg2e06105.help//bm1/tracks-v1a1/mono.m3u8",
+      "url": "https://esraerol55.sms23tsg2e06105.help//bm1/tracks-v1a1/mono.m3u8",
       "group": "Spor"
     },
     {
       "name": "beIN Sports Max 2",
-      "url": "https://ds.sms23tsg2e06105.help//bm2/tracks-v1a1/mono.m3u8",
+      "url": "https://esraerol55.sms23tsg2e06105.help//bm2/tracks-v1a1/mono.m3u8",
       "group": "Spor"
     },
     {
       "name": "S Sport",
-      "url": "https://ds.sms23tsg2e06105.help//ss/tracks-v1a1/mono.m3u8",
+      "url": "https://esraerol55.sms23tsg2e06105.help//ss/tracks-v1a1/mono.m3u8",
       "group": "Spor"
     },
     {
       "name": "S Sport 2",
-      "url": "https://ds.sms23tsg2e06105.help//ss2/tracks-v1a1/mono.m3u8",
+      "url": "https://esraerol55.sms23tsg2e06105.help//ss2/tracks-v1a1/mono.m3u8",
       "group": "Spor"
     },
     {
       "name": "A Spor",
-      "url": "https://ds.sms23tsg2e06105.help//aspor/tracks-v1a1/mono.m3u8",
+      "url": "https://esraerol55.sms23tsg2e06105.help//aspor/tracks-v1a1/mono.m3u8",
       "group": "Spor"
     },
     {
       "name": "trt-spor",
-      "url": "https://ds.sms23tsg2e06105.help//trtspor/tracks-v1a1/mono.m3u8",
+      "url": "https://esraerol55.sms23tsg2e06105.help//trtspor/tracks-v1a1/mono.m3u8",
       "group": "Spor"
     },
     {
       "name": "trt-1",
-      "url": "https://ds.sms23tsg2e06105.help//trt1/tracks-v1a1/mono.m3u8",
+      "url": "https://esraerol55.sms23tsg2e06105.help//trt1/tracks-v1a1/mono.m3u8",
       "group": "Spor"
     }
   ]
