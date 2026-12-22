@@ -1,65 +1,65 @@
 {
-  "last_update": "2026-12-22T10:00:39.331174",
+  "last_update": "2026-12-22T17:33:08.024672",
   "total_channels": 12,
   "channels": [
     {
       "name": "beIN Sports 1",
-      "url": "https://esraerol55.sms23tsg2e06105.help//beyins1/tracks-v1a1/mono.m3u8",
+      "url": "https://akparti.sebis.help//beyins1/tracks-v1a1/mono.m3u8",
       "group": "Spor"
     },
     {
       "name": "beIN Sports 2",
-      "url": "https://esraerol55.sms23tsg2e06105.help//b2/tracks-v1a1/mono.m3u8",
+      "url": "https://akparti.sebis.help//b2/tracks-v1a1/mono.m3u8",
       "group": "Spor"
     },
     {
       "name": "beIN Sports 3",
-      "url": "https://esraerol55.sms23tsg2e06105.help//b3/tracks-v1a1/mono.m3u8",
+      "url": "https://akparti.sebis.help//b3/tracks-v1a1/mono.m3u8",
       "group": "Spor"
     },
     {
       "name": "beIN Sports 4",
-      "url": "https://esraerol55.sms23tsg2e06105.help//b4/tracks-v1a1/mono.m3u8",
+      "url": "https://akparti.sebis.help//b4/tracks-v1a1/mono.m3u8",
       "group": "Spor"
     },
     {
       "name": "beIN Sports 5",
-      "url": "https://esraerol55.sms23tsg2e06105.help//b5/tracks-v1a1/mono.m3u8",
+      "url": "https://akparti.sebis.help//b5/tracks-v1a1/mono.m3u8",
       "group": "Spor"
     },
     {
       "name": "beIN Sports Max 1",
-      "url": "https://esraerol55.sms23tsg2e06105.help//bm1/tracks-v1a1/mono.m3u8",
+      "url": "https://akparti.sebis.help//bm1/tracks-v1a1/mono.m3u8",
       "group": "Spor"
     },
     {
       "name": "beIN Sports Max 2",
-      "url": "https://esraerol55.sms23tsg2e06105.help//bm2/tracks-v1a1/mono.m3u8",
+      "url": "https://akparti.sebis.help//bm2/tracks-v1a1/mono.m3u8",
       "group": "Spor"
     },
     {
       "name": "S Sport",
-      "url": "https://esraerol55.sms23tsg2e06105.help//ss/tracks-v1a1/mono.m3u8",
+      "url": "https://akparti.sebis.help//ss/tracks-v1a1/mono.m3u8",
       "group": "Spor"
     },
     {
       "name": "S Sport 2",
-      "url": "https://esraerol55.sms23tsg2e06105.help//ss2/tracks-v1a1/mono.m3u8",
+      "url": "https://akparti.sebis.help//ss2/tracks-v1a1/mono.m3u8",
       "group": "Spor"
     },
     {
       "name": "A Spor",
-      "url": "https://esraerol55.sms23tsg2e06105.help//aspor/tracks-v1a1/mono.m3u8",
+      "url": "https://akparti.sebis.help//aspor/tracks-v1a1/mono.m3u8",
       "group": "Spor"
     },
     {
       "name": "trt-spor",
-      "url": "https://esraerol55.sms23tsg2e06105.help//trtspor/tracks-v1a1/mono.m3u8",
+      "url": "https://akparti.sebis.help//trtspor/tracks-v1a1/mono.m3u8",
       "group": "Spor"
     },
     {
       "name": "trt-1",
-      "url": "https://esraerol55.sms23tsg2e06105.help//trt1/tracks-v1a1/mono.m3u8",
+      "url": "https://akparti.sebis.help//trt1/tracks-v1a1/mono.m3u8",
       "group": "Spor"
     }
   ]
