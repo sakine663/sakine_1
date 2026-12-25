@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-25T17:14:37.020857",
+  "last_update": "2026-12-25T22:12:54.218046",
   "total_channels": 12,
   "channels": [
     {
@@ -54,7 +54,7 @@
     },
     {
       "name": "trt-spor",
-      "url": "https://arda.kfsdgksdgstr1.help//aspor/tracks-v1a1/mono.m3u8",
+      "url": "https://arda.kfsdgksdgstr1.help//trtspor/tracks-v1a1/mono.m3u8",
       "group": "Spor"
     },
     {
