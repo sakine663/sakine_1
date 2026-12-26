@@ -1,65 +1,65 @@
 {
-  "last_update": "2026-12-26T09:07:44.592480",
+  "last_update": "2026-12-26T15:45:53.584141",
   "total_channels": 12,
   "channels": [
     {
       "name": "beIN Sports 1",
-      "url": "https://arda.kfsdgksdgstr1.help//beyins1/tracks-v1a1/mono.m3u8",
+      "url": "https://ds.erenbrotha.help//beyins1/tracks-v1a1/mono.m3u8",
       "group": "Spor"
     },
     {
       "name": "beIN Sports 2",
-      "url": "https://arda.kfsdgksdgstr1.help//b2/tracks-v1a1/mono.m3u8",
+      "url": "https://ds.erenbrotha.help//b2/tracks-v1a1/mono.m3u8",
       "group": "Spor"
     },
     {
       "name": "beIN Sports 3",
-      "url": "https://arda.kfsdgksdgstr1.help//b3/tracks-v1a1/mono.m3u8",
+      "url": "https://ds.erenbrotha.help//b3/tracks-v1a1/mono.m3u8",
       "group": "Spor"
     },
     {
       "name": "beIN Sports 4",
-      "url": "https://arda.kfsdgksdgstr1.help//b4/tracks-v1a1/mono.m3u8",
+      "url": "https://ds.erenbrotha.help//b4/tracks-v1a1/mono.m3u8",
       "group": "Spor"
     },
     {
       "name": "beIN Sports 5",
-      "url": "https://arda.kfsdgksdgstr1.help//b5/tracks-v1a1/mono.m3u8",
+      "url": "https://ds.erenbrotha.help//b5/tracks-v1a1/mono.m3u8",
       "group": "Spor"
     },
     {
       "name": "beIN Sports Max 1",
-      "url": "https://arda.kfsdgksdgstr1.help//bm1/tracks-v1a1/mono.m3u8",
+      "url": "https://ds.erenbrotha.help//bm1/tracks-v1a1/mono.m3u8",
       "group": "Spor"
     },
     {
       "name": "beIN Sports Max 2",
-      "url": "https://arda.kfsdgksdgstr1.help//bm2/tracks-v1a1/mono.m3u8",
+      "url": "https://ds.erenbrotha.help//bm2/tracks-v1a1/mono.m3u8",
       "group": "Spor"
     },
     {
       "name": "S Sport",
-      "url": "https://arda.kfsdgksdgstr1.help//ss/tracks-v1a1/mono.m3u8",
+      "url": "https://ds.erenbrotha.help//ss/tracks-v1a1/mono.m3u8",
       "group": "Spor"
     },
     {
       "name": "S Sport 2",
-      "url": "https://arda.kfsdgksdgstr1.help//ss2/tracks-v1a1/mono.m3u8",
+      "url": "https://ds.erenbrotha.help//ss2/tracks-v1a1/mono.m3u8",
       "group": "Spor"
     },
     {
       "name": "A Spor",
-      "url": "https://arda.kfsdgksdgstr1.help//aspor/tracks-v1a1/mono.m3u8",
+      "url": "https://ds.erenbrotha.help//aspor/tracks-v1a1/mono.m3u8",
       "group": "Spor"
     },
     {
       "name": "trt-spor",
-      "url": "https://arda.kfsdgksdgstr1.help//trtspor/tracks-v1a1/mono.m3u8",
+      "url": "https://ds.erenbrotha.help//trtspor/tracks-v1a1/mono.m3u8",
       "group": "Spor"
     },
     {
       "name": "trt-1",
-      "url": "https://arda.kfsdgksdgstr1.help//trt1/tracks-v1a1/mono.m3u8",
+      "url": "https://ds.erenbrotha.help//trt1/tracks-v1a1/mono.m3u8",
       "group": "Spor"
     }
   ]
