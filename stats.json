@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-27T16:57:02.267615",
+  "last_update": "2026-12-27T21:24:04.407843",
   "total_channels": 12,
   "channels": [
     {
@@ -54,7 +54,7 @@
     },
     {
       "name": "trt-spor",
-      "url": "https://mayk.ardaspor52.top//trtspor/tracks-v1a1/mono.m3u8",
+      "url": "https://mayk.ardaspor52.top//aspor/tracks-v1a1/mono.m3u8",
       "group": "Spor"
     },
     {
