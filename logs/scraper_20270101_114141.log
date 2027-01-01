@@ -1,0 +1,508 @@
+2027-01-01 11:41:43,987 [INFO] 🌐 BASE_URL: https://www.atomsportv520.top
+2027-01-01 11:41:44,831 [INFO] Başlanıyor... 24 kanal taranacak
+2027-01-01 11:41:44,831 [INFO] Using default request storage
+2027-01-01 11:41:44,835 [INFO] Created proxy listening on 127.0.0.1:45307
+2027-01-01 11:41:45,519 [INFO] Capturing request: http://clients2.google.com/time/1/current?cup2key=ML-DSA-44-10:3G4ej78nsj2e4A-FpzkWPx0MObCeEtJpeNi7zoGzSh4&cup2hreq=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+2027-01-01 11:41:45,603 [INFO] 
+[1/24]
+2027-01-01 11:41:45,603 [INFO] 🔍 beIN Sports 1 → https://www.atomsportv520.top/matches?id=bein-sports-1
+2027-01-01 11:41:45,649 [INFO] Capturing response: http://clients2.google.com/time/1/current?cup2key=ML-DSA-44-10:3G4ej78nsj2e4A-FpzkWPx0MObCeEtJpeNi7zoGzSh4&cup2hreq=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 200 OK
+2027-01-01 11:41:45,861 [INFO] Capturing request: https://update.googleapis.com/service/update2/json?cup2key=ML-DSA-44-16:0Bn7n-WaJ2pUNGd38s4A-RGWfEgYhCMgzvmXC0LLytE&cup2hreq=5b9019e27dea479d44e9e369896085f952fba77b54d88776be192bd61be33e49
+2027-01-01 11:41:45,919 [INFO] Capturing response: https://update.googleapis.com/service/update2/json?cup2key=ML-DSA-44-16:0Bn7n-WaJ2pUNGd38s4A-RGWfEgYhCMgzvmXC0LLytE&cup2hreq=5b9019e27dea479d44e9e369896085f952fba77b54d88776be192bd61be33e49 200 
+2027-01-01 11:41:45,956 [INFO] Capturing request: https://www.atomsportv520.top/matches?id=bein-sports-1
+2027-01-01 11:41:45,959 [INFO] Capturing request: https://www.google.com/async/folae?async=_fmt:pb&udm=50&client_locale=en-US&client_country=ZZ
+2027-01-01 11:41:45,968 [INFO] Capturing request: https://update.googleapis.com/service/update2/json?cup2key=ML-DSA-44-16:tIM2ctPvtTW-08N5QCG5TsC3QmvOfe1BNVlp133IuSo&cup2hreq=89d50ce595034cf0c8b6851fd15213e2b6b819bc584ec8e618538a4a12c0a64f
+2027-01-01 11:41:45,993 [INFO] Capturing response: https://www.atomsportv520.top/matches?id=bein-sports-1 200 
+2027-01-01 11:41:46,003 [INFO] Capturing response: https://www.google.com/async/folae?async=_fmt:pb&udm=50&client_locale=en-US&client_country=ZZ 200 
+2027-01-01 11:41:46,032 [INFO] Capturing response: https://update.googleapis.com/service/update2/json?cup2key=ML-DSA-44-16:tIM2ctPvtTW-08N5QCG5TsC3QmvOfe1BNVlp133IuSo&cup2hreq=89d50ce595034cf0c8b6851fd15213e2b6b819bc584ec8e618538a4a12c0a64f 200 
+2027-01-01 11:41:46,084 [INFO] Capturing request: https://update.googleapis.com/service/update2/json?cup2key=ML-DSA-44-16:wcTwNUlj0xhB5ROUqhEEwNUqvZYpSoyRkFL9E2ekwBM&cup2hreq=4826ec974623880ca750fd778157a8b1e863628ed367ca06df3b70c80de18b14
+2027-01-01 11:41:46,148 [INFO] Capturing response: https://update.googleapis.com/service/update2/json?cup2key=ML-DSA-44-16:wcTwNUlj0xhB5ROUqhEEwNUqvZYpSoyRkFL9E2ekwBM&cup2hreq=4826ec974623880ca750fd778157a8b1e863628ed367ca06df3b70c80de18b14 200 
+2027-01-01 11:41:46,240 [INFO] Capturing request: https://cdn.jsdelivr.net/npm/@clappr/player@0.11.16/dist/clappr.min.js
+2027-01-01 11:41:46,242 [INFO] Capturing request: https://cdn.jsdelivr.net/npm/@clappr/hlsjs-playback@1.8.3/dist/hlsjs-playback.min.js
+2027-01-01 11:41:46,243 [INFO] Capturing request: https://cdn.jsdelivr.net/npm/level-selector/dist/level-selector.min.js
+2027-01-01 11:41:46,273 [INFO] Capturing request: https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092
+2027-01-01 11:41:46,294 [INFO] Capturing response: https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092 200 
+2027-01-01 11:41:46,312 [INFO] Capturing response: https://cdn.jsdelivr.net/npm/@clappr/player@0.11.16/dist/clappr.min.js 200 
+2027-01-01 11:41:46,327 [INFO] Capturing response: https://cdn.jsdelivr.net/npm/@clappr/hlsjs-playback@1.8.3/dist/hlsjs-playback.min.js 200 
+2027-01-01 11:41:46,332 [INFO] Capturing response: https://cdn.jsdelivr.net/npm/level-selector/dist/level-selector.min.js 200 
+2027-01-01 11:41:46,461 [INFO] Capturing request: https://www.atomsportv520.top/cdn-cgi/rum?
+2027-01-01 11:41:46,565 [INFO] Capturing request: https://www.atomsportv520.top/favicon.ico
+2027-01-01 11:41:46,619 [INFO] Capturing response: https://www.atomsportv520.top/favicon.ico 200 
+2027-01-01 11:41:46,622 [INFO] Capturing response: https://www.atomsportv520.top/cdn-cgi/rum? 204 
+2027-01-01 11:41:46,658 [INFO] Capturing request: https://teletv15.top/load/yayinlink.php?id=bein-sports-1
+2027-01-01 11:41:47,223 [INFO] Capturing response: https://teletv15.top/load/yayinlink.php?id=bein-sports-1 200 
+2027-01-01 11:41:47,395 [INFO] Capturing request: https://www.atomsportv520.top/assets/img/player/player_logo_6a87a2e2eecc5.png
+2027-01-01 11:41:47,442 [INFO] Capturing response: https://www.atomsportv520.top/assets/img/player/player_logo_6a87a2e2eecc5.png 200 
+2027-01-01 11:41:47,638 [INFO] Capturing request: https://g1b.kdjfdsdfks.help//beyins1/tracks-v1a1/mono.m3u8
+2027-01-01 11:41:47,876 [INFO] Capturing response: https://g1b.kdjfdsdfks.help//beyins1/tracks-v1a1/mono.m3u8 200 
+2027-01-01 11:41:48,343 [INFO] Capturing request: https://tr.kdjfdsdfks.help/beyins1/tracks-v1a1/2027/01/01/11/41/39-06000.jpg
+2027-01-01 11:41:49,487 [INFO]   ✅ M3U8 bulundu: https://g1b.kdjfdsdfks.help//beyins1/tracks-v1a1/mono.m3u8
+2027-01-01 11:41:49,903 [INFO] Capturing response: https://tr.kdjfdsdfks.help/beyins1/tracks-v1a1/2027/01/01/11/41/39-06000.jpg 200 
+2027-01-01 11:41:50,368 [INFO] Capturing request: https://tr.kdjfdsdfks.help/beyins1/tracks-v1a1/2027/01/01/11/41/45-06000.jpg
+2027-01-01 11:41:50,487 [INFO] 
+[2/24]
+2027-01-01 11:41:50,488 [INFO] 🔍 beIN Sports 2 → https://www.atomsportv520.top/matches?id=bein-sports-2
+2027-01-01 11:41:50,599 [INFO] Capturing request: https://www.atomsportv520.top/matches?id=bein-sports-2
+2027-01-01 11:41:50,637 [INFO] Capturing response: https://www.atomsportv520.top/matches?id=bein-sports-2 200 
+2027-01-01 11:41:50,650 [INFO] Capturing request: https://www.atomsportv520.top/cdn-cgi/rum?
+2027-01-01 11:41:50,696 [INFO] Capturing request: https://www.atomsportv520.top/cdn-cgi/rum?
+2027-01-01 11:41:50,798 [INFO] Capturing request: https://teletv15.top/load/yayinlink.php?id=bein-sports-2
+2027-01-01 11:41:50,801 [INFO] Capturing response: https://www.atomsportv520.top/cdn-cgi/rum? 204 
+2027-01-01 11:41:50,802 [INFO] Capturing request: https://www.atomsportv520.top/favicon.ico
+2027-01-01 11:41:50,834 [INFO] Capturing response: https://www.atomsportv520.top/favicon.ico 200 
+2027-01-01 11:41:50,855 [INFO] Capturing response: https://www.atomsportv520.top/cdn-cgi/rum? 204 
+2027-01-01 11:41:50,978 [INFO] Capturing response: https://teletv15.top/load/yayinlink.php?id=bein-sports-2 200 
+2027-01-01 11:41:51,091 [INFO] Capturing request: https://www.atomsportv520.top/assets/img/player/player_logo_6a87a2e2eecc5.png
+2027-01-01 11:41:51,100 [INFO] Capturing request: https://g1b.kdjfdsdfks.help//b2/tracks-v1a1/mono.m3u8
+2027-01-01 11:41:51,220 [INFO] Capturing response: https://www.atomsportv520.top/assets/img/player/player_logo_6a87a2e2eecc5.png 304 
+2027-01-01 11:41:51,289 [INFO] Capturing response: https://g1b.kdjfdsdfks.help//b2/tracks-v1a1/mono.m3u8 200 
+2027-01-01 11:41:51,400 [INFO] Capturing request: https://tr.kdjfdsdfks.help/b2/tracks-v1a1/2027/01/01/11/41/11-06000.jpg
+2027-01-01 11:41:51,912 [INFO] Capturing response: https://tr.kdjfdsdfks.help/beyins1/tracks-v1a1/2027/01/01/11/41/45-06000.jpg 200 
+2027-01-01 11:41:52,153 [INFO] 127.0.0.1:44176: ProtocolException("Error in HTTP connection: Http2ZombieException('Connection or stream already dead: 1798803712.0540156, False')")
+2027-01-01 11:41:52,234 [INFO] Capturing response: https://tr.kdjfdsdfks.help/b2/tracks-v1a1/2027/01/01/11/41/11-06000.jpg 200 
+2027-01-01 11:41:52,382 [INFO] Capturing request: https://tr.kdjfdsdfks.help/b2/tracks-v1a1/2027/01/01/11/41/17-06000.jpg
+2027-01-01 11:41:52,788 [INFO] Capturing response: https://tr.kdjfdsdfks.help/b2/tracks-v1a1/2027/01/01/11/41/17-06000.jpg 200 
+2027-01-01 11:41:52,977 [INFO] Capturing request: https://tr.kdjfdsdfks.help/b2/tracks-v1a1/2027/01/01/11/41/23-06000.jpg
+2027-01-01 11:41:53,345 [INFO] Capturing response: https://tr.kdjfdsdfks.help/b2/tracks-v1a1/2027/01/01/11/41/23-06000.jpg 200 
+2027-01-01 11:41:53,712 [INFO]   ✅ M3U8 bulundu: https://g1b.kdjfdsdfks.help//b2/tracks-v1a1/mono.m3u8
+2027-01-01 11:41:54,712 [INFO] 
+[3/24]
+2027-01-01 11:41:54,712 [INFO] 🔍 beIN Sports 3 → https://www.atomsportv520.top/matches?id=bein-sports-3
+2027-01-01 11:41:54,825 [INFO] Capturing request: https://www.atomsportv520.top/matches?id=bein-sports-3
+2027-01-01 11:41:54,852 [INFO] Capturing response: https://www.atomsportv520.top/matches?id=bein-sports-3 200 
+2027-01-01 11:41:54,861 [INFO] Capturing request: https://www.atomsportv520.top/cdn-cgi/rum?
+2027-01-01 11:41:54,882 [INFO] Capturing request: https://www.atomsportv520.top/cdn-cgi/rum?
+2027-01-01 11:41:54,981 [INFO] Capturing request: https://teletv15.top/load/yayinlink.php?id=bein-sports-3
+2027-01-01 11:41:54,983 [INFO] Capturing request: https://www.atomsportv520.top/favicon.ico
+2027-01-01 11:41:54,993 [INFO] Capturing response: https://www.atomsportv520.top/cdn-cgi/rum? 204 
+2027-01-01 11:41:55,002 [INFO] Capturing response: https://www.atomsportv520.top/cdn-cgi/rum? 204 
+2027-01-01 11:41:55,017 [INFO] Capturing response: https://www.atomsportv520.top/favicon.ico 200 
+2027-01-01 11:41:55,162 [INFO] Capturing response: https://teletv15.top/load/yayinlink.php?id=bein-sports-3 200 
+2027-01-01 11:41:55,273 [INFO] Capturing request: https://www.atomsportv520.top/assets/img/player/player_logo_6a87a2e2eecc5.png
+2027-01-01 11:41:55,282 [INFO] Capturing request: https://g1b.kdjfdsdfks.help//b3/tracks-v1a1/mono.m3u8
+2027-01-01 11:41:55,405 [INFO] Capturing response: https://www.atomsportv520.top/assets/img/player/player_logo_6a87a2e2eecc5.png 304 
+2027-01-01 11:41:55,464 [INFO] Capturing response: https://g1b.kdjfdsdfks.help//b3/tracks-v1a1/mono.m3u8 200 
+2027-01-01 11:41:55,574 [INFO] Capturing request: https://tr.kdjfdsdfks.help/b3/tracks-v1a1/2027/01/01/11/41/00-06000.jpg
+2027-01-01 11:41:55,979 [INFO] Capturing response: https://tr.kdjfdsdfks.help/b3/tracks-v1a1/2027/01/01/11/41/00-06000.jpg 200 
+2027-01-01 11:41:56,130 [INFO] Capturing request: https://tr.kdjfdsdfks.help/b3/tracks-v1a1/2027/01/01/11/41/06-06000.jpg
+2027-01-01 11:41:56,528 [INFO] Capturing response: https://tr.kdjfdsdfks.help/b3/tracks-v1a1/2027/01/01/11/41/06-06000.jpg 200 
+2027-01-01 11:41:56,718 [INFO] Capturing request: https://tr.kdjfdsdfks.help/b3/tracks-v1a1/2027/01/01/11/41/12-06000.jpg
+2027-01-01 11:41:57,150 [INFO] Capturing response: https://tr.kdjfdsdfks.help/b3/tracks-v1a1/2027/01/01/11/41/12-06000.jpg 200 
+2027-01-01 11:41:57,907 [INFO]   ✅ M3U8 bulundu: https://g1b.kdjfdsdfks.help//b3/tracks-v1a1/mono.m3u8
+2027-01-01 11:41:58,908 [INFO] 
+[4/24]
+2027-01-01 11:41:58,908 [INFO] 🔍 beIN Sports 4 → https://www.atomsportv520.top/matches?id=bein-sports-4
+2027-01-01 11:41:59,018 [INFO] Capturing request: https://www.atomsportv520.top/matches?id=bein-sports-4
+2027-01-01 11:41:59,045 [INFO] Capturing response: https://www.atomsportv520.top/matches?id=bein-sports-4 200 
+2027-01-01 11:41:59,053 [INFO] Capturing request: https://www.atomsportv520.top/cdn-cgi/rum?
+2027-01-01 11:41:59,075 [INFO] Capturing request: https://www.atomsportv520.top/cdn-cgi/rum?
+2027-01-01 11:41:59,171 [INFO] Capturing request: https://teletv15.top/load/yayinlink.php?id=bein-sports-4
+2027-01-01 11:41:59,176 [INFO] Capturing request: https://www.atomsportv520.top/favicon.ico
+2027-01-01 11:41:59,186 [INFO] Capturing response: https://www.atomsportv520.top/cdn-cgi/rum? 204 
+2027-01-01 11:41:59,193 [INFO] Capturing response: https://www.atomsportv520.top/cdn-cgi/rum? 204 
+2027-01-01 11:41:59,207 [INFO] Capturing response: https://www.atomsportv520.top/favicon.ico 200 
+2027-01-01 11:41:59,349 [INFO] Capturing response: https://teletv15.top/load/yayinlink.php?id=bein-sports-4 200 
+2027-01-01 11:41:59,502 [INFO] Capturing request: https://www.atomsportv520.top/assets/img/player/player_logo_6a87a2e2eecc5.png
+2027-01-01 11:41:59,511 [INFO] Capturing request: https://g1b.kdjfdsdfks.help//b4/tracks-v1a1/mono.m3u8
+2027-01-01 11:41:59,619 [INFO] Capturing response: https://www.atomsportv520.top/assets/img/player/player_logo_6a87a2e2eecc5.png 304 
+2027-01-01 11:41:59,686 [INFO] Capturing response: https://g1b.kdjfdsdfks.help//b4/tracks-v1a1/mono.m3u8 200 
+2027-01-01 11:41:59,836 [INFO] Capturing request: https://tr.kdjfdsdfks.help/b4/tracks-v1a1/2027/01/01/11/41/22-06000.jpg
+2027-01-01 11:42:00,220 [INFO] Capturing response: https://tr.kdjfdsdfks.help/b4/tracks-v1a1/2027/01/01/11/41/22-06000.jpg 200 
+2027-01-01 11:42:00,409 [INFO] Capturing request: https://tr.kdjfdsdfks.help/b4/tracks-v1a1/2027/01/01/11/41/28-06000.jpg
+2027-01-01 11:42:00,808 [INFO] Capturing response: https://tr.kdjfdsdfks.help/b4/tracks-v1a1/2027/01/01/11/41/28-06000.jpg 200 
+2027-01-01 11:42:00,998 [INFO] Capturing request: https://tr.kdjfdsdfks.help/b4/tracks-v1a1/2027/01/01/11/41/34-06000.jpg
+2027-01-01 11:42:01,377 [INFO] Capturing response: https://tr.kdjfdsdfks.help/b4/tracks-v1a1/2027/01/01/11/41/34-06000.jpg 200 
+2027-01-01 11:42:02,096 [INFO]   ✅ M3U8 bulundu: https://g1b.kdjfdsdfks.help//b4/tracks-v1a1/mono.m3u8
+2027-01-01 11:42:03,096 [INFO] 
+[5/24]
+2027-01-01 11:42:03,096 [INFO] 🔍 beIN Sports 5 → https://www.atomsportv520.top/matches?id=bein-sports-5
+2027-01-01 11:42:03,206 [INFO] Capturing request: https://www.atomsportv520.top/matches?id=bein-sports-5
+2027-01-01 11:42:03,246 [INFO] Capturing response: https://www.atomsportv520.top/matches?id=bein-sports-5 200 
+2027-01-01 11:42:03,256 [INFO] Capturing request: https://www.atomsportv520.top/cdn-cgi/rum?
+2027-01-01 11:42:03,275 [INFO] Capturing request: https://www.atomsportv520.top/cdn-cgi/rum?
+2027-01-01 11:42:03,370 [INFO] Capturing request: https://teletv15.top/load/yayinlink.php?id=bein-sports-5
+2027-01-01 11:42:03,377 [INFO] Capturing request: https://www.atomsportv520.top/favicon.ico
+2027-01-01 11:42:03,387 [INFO] Capturing response: https://www.atomsportv520.top/cdn-cgi/rum? 204 
+2027-01-01 11:42:03,393 [INFO] Capturing response: https://www.atomsportv520.top/cdn-cgi/rum? 204 
+2027-01-01 11:42:03,411 [INFO] Capturing response: https://www.atomsportv520.top/favicon.ico 200 
+2027-01-01 11:42:03,550 [INFO] Capturing response: https://teletv15.top/load/yayinlink.php?id=bein-sports-5 200 
+2027-01-01 11:42:03,661 [INFO] Capturing request: https://www.atomsportv520.top/assets/img/player/player_logo_6a87a2e2eecc5.png
+2027-01-01 11:42:03,669 [INFO] Capturing request: https://g1b.kdjfdsdfks.help//b5/tracks-v1a1/mono.m3u8
+2027-01-01 11:42:03,780 [INFO] Capturing response: https://www.atomsportv520.top/assets/img/player/player_logo_6a87a2e2eecc5.png 304 
+2027-01-01 11:42:03,827 [INFO] Capturing response: https://g1b.kdjfdsdfks.help//b5/tracks-v1a1/mono.m3u8 200 
+2027-01-01 11:42:03,936 [INFO] Capturing request: https://tr.kdjfdsdfks.help/b5/tracks-v1a1/2027/01/01/11/41/52-06000.jpg
+2027-01-01 11:42:04,342 [INFO] Capturing response: https://tr.kdjfdsdfks.help/b5/tracks-v1a1/2027/01/01/11/41/52-06000.jpg 200 
+2027-01-01 11:42:04,496 [INFO] Capturing request: https://tr.kdjfdsdfks.help/b5/tracks-v1a1/2027/01/01/11/41/58-06000.jpg
+2027-01-01 11:42:04,907 [INFO] Capturing response: https://tr.kdjfdsdfks.help/b5/tracks-v1a1/2027/01/01/11/41/58-06000.jpg 200 
+2027-01-01 11:42:05,094 [INFO] Capturing request: https://tr.kdjfdsdfks.help/b5/tracks-v1a1/2027/01/01/11/42/04-06000.jpg
+2027-01-01 11:42:05,464 [INFO] Capturing response: https://tr.kdjfdsdfks.help/b5/tracks-v1a1/2027/01/01/11/42/04-06000.jpg 200 
+2027-01-01 11:42:06,296 [INFO]   ✅ M3U8 bulundu: https://g1b.kdjfdsdfks.help//b5/tracks-v1a1/mono.m3u8
+2027-01-01 11:42:07,296 [INFO] 
+[6/24]
+2027-01-01 11:42:07,297 [INFO] 🔍 beIN Sports Max 1 → https://www.atomsportv520.top/matches?id=bein-sports-max-1
+2027-01-01 11:42:07,407 [INFO] Capturing request: https://www.atomsportv520.top/matches?id=bein-sports-max-1
+2027-01-01 11:42:07,444 [INFO] Capturing response: https://www.atomsportv520.top/matches?id=bein-sports-max-1 200 
+2027-01-01 11:42:07,452 [INFO] Capturing request: https://www.atomsportv520.top/cdn-cgi/rum?
+2027-01-01 11:42:07,474 [INFO] Capturing request: https://www.atomsportv520.top/cdn-cgi/rum?
+2027-01-01 11:42:07,570 [INFO] Capturing request: https://teletv15.top/load/yayinlink.php?id=bein-sports-max-1
+2027-01-01 11:42:07,577 [INFO] Capturing request: https://www.atomsportv520.top/favicon.ico
+2027-01-01 11:42:07,586 [INFO] Capturing response: https://www.atomsportv520.top/cdn-cgi/rum? 204 
+2027-01-01 11:42:07,591 [INFO] Capturing response: https://www.atomsportv520.top/cdn-cgi/rum? 204 
+2027-01-01 11:42:07,614 [INFO] Capturing response: https://www.atomsportv520.top/favicon.ico 200 
+2027-01-01 11:42:07,748 [INFO] Capturing response: https://teletv15.top/load/yayinlink.php?id=bein-sports-max-1 200 
+2027-01-01 11:42:07,898 [INFO] Capturing request: https://www.atomsportv520.top/assets/img/player/player_logo_6a87a2e2eecc5.png
+2027-01-01 11:42:07,907 [INFO] Capturing request: https://g1b.kdjfdsdfks.help//bm1/tracks-v1a1/mono.m3u8
+2027-01-01 11:42:08,029 [INFO] Capturing response: https://www.atomsportv520.top/assets/img/player/player_logo_6a87a2e2eecc5.png 304 
+2027-01-01 11:42:08,092 [INFO] Capturing response: https://g1b.kdjfdsdfks.help//bm1/tracks-v1a1/mono.m3u8 200 
+2027-01-01 11:42:08,242 [INFO] Capturing request: https://tr.kdjfdsdfks.help/bm1/tracks-v1a1/2027/01/01/11/41/55-06000.jpg
+2027-01-01 11:42:08,729 [INFO] Capturing response: https://tr.kdjfdsdfks.help/bm1/tracks-v1a1/2027/01/01/11/41/55-06000.jpg 200 
+2027-01-01 11:42:08,893 [INFO] Capturing request: https://tr.kdjfdsdfks.help/bm1/tracks-v1a1/2027/01/01/11/42/01-06000.jpg
+2027-01-01 11:42:09,285 [INFO] Capturing response: https://tr.kdjfdsdfks.help/bm1/tracks-v1a1/2027/01/01/11/42/01-06000.jpg 200 
+2027-01-01 11:42:09,467 [INFO] Capturing request: https://tr.kdjfdsdfks.help/bm1/tracks-v1a1/2027/01/01/11/42/07-06000.jpg
+2027-01-01 11:42:09,800 [INFO] Capturing response: https://tr.kdjfdsdfks.help/bm1/tracks-v1a1/2027/01/01/11/42/07-06000.jpg 200 
+2027-01-01 11:42:10,493 [INFO]   ✅ M3U8 bulundu: https://g1b.kdjfdsdfks.help//bm1/tracks-v1a1/mono.m3u8
+2027-01-01 11:42:11,493 [INFO] 
+[7/24]
+2027-01-01 11:42:11,493 [INFO] 🔍 beIN Sports Max 2 → https://www.atomsportv520.top/matches?id=bein-sports-max-2
+2027-01-01 11:42:11,603 [INFO] Capturing request: https://www.atomsportv520.top/matches?id=bein-sports-max-2
+2027-01-01 11:42:11,756 [INFO] Capturing response: https://www.atomsportv520.top/matches?id=bein-sports-max-2 200 
+2027-01-01 11:42:11,765 [INFO] Capturing request: https://www.atomsportv520.top/cdn-cgi/rum?
+2027-01-01 11:42:11,789 [INFO] Capturing request: https://www.atomsportv520.top/cdn-cgi/rum?
+2027-01-01 11:42:11,890 [INFO] Capturing request: https://www.atomsportv520.top/favicon.ico
+2027-01-01 11:42:11,891 [INFO] Capturing request: https://teletv15.top/load/yayinlink.php?id=bein-sports-max-2
+2027-01-01 11:42:11,893 [INFO] Capturing response: https://www.atomsportv520.top/cdn-cgi/rum? 204 
+2027-01-01 11:42:11,928 [INFO] Capturing response: https://www.atomsportv520.top/favicon.ico 200 
+2027-01-01 11:42:11,948 [INFO] Capturing response: https://www.atomsportv520.top/cdn-cgi/rum? 204 
+2027-01-01 11:42:12,062 [INFO] Capturing response: https://teletv15.top/load/yayinlink.php?id=bein-sports-max-2 200 
+2027-01-01 11:42:12,173 [INFO] Capturing request: https://www.atomsportv520.top/assets/img/player/player_logo_6a87a2e2eecc5.png
+2027-01-01 11:42:12,182 [INFO] Capturing request: https://g1b.kdjfdsdfks.help//bm2/tracks-v1a1/mono.m3u8
+2027-01-01 11:42:12,292 [INFO] Capturing response: https://www.atomsportv520.top/assets/img/player/player_logo_6a87a2e2eecc5.png 304 
+2027-01-01 11:42:12,322 [INFO] Capturing response: https://g1b.kdjfdsdfks.help//bm2/tracks-v1a1/mono.m3u8 200 
+2027-01-01 11:42:12,431 [INFO] Capturing request: https://tr.kdjfdsdfks.help/bm2/tracks-v1a1/2027/01/01/11/41/54-06000.jpg
+2027-01-01 11:42:12,855 [INFO] Capturing response: https://tr.kdjfdsdfks.help/bm2/tracks-v1a1/2027/01/01/11/41/54-06000.jpg 200 
+2027-01-01 11:42:13,058 [INFO] Capturing request: https://tr.kdjfdsdfks.help/bm2/tracks-v1a1/2027/01/01/11/42/00-06000.jpg
+2027-01-01 11:42:13,559 [INFO] Capturing response: https://tr.kdjfdsdfks.help/bm2/tracks-v1a1/2027/01/01/11/42/00-06000.jpg 200 
+2027-01-01 11:42:13,758 [INFO] Capturing request: https://tr.kdjfdsdfks.help/bm2/tracks-v1a1/2027/01/01/11/42/06-06000.jpg
+2027-01-01 11:42:14,158 [INFO] Capturing response: https://tr.kdjfdsdfks.help/bm2/tracks-v1a1/2027/01/01/11/42/06-06000.jpg 200 
+2027-01-01 11:42:14,808 [INFO]   ✅ M3U8 bulundu: https://g1b.kdjfdsdfks.help//bm2/tracks-v1a1/mono.m3u8
+2027-01-01 11:42:15,809 [INFO] 
+[8/24]
+2027-01-01 11:42:15,809 [INFO] 🔍 S Sport → https://www.atomsportv520.top/matches?id=s-sport
+2027-01-01 11:42:15,920 [INFO] Capturing request: https://www.atomsportv520.top/matches?id=s-sport
+2027-01-01 11:42:16,095 [INFO] Capturing response: https://www.atomsportv520.top/matches?id=s-sport 200 
+2027-01-01 11:42:16,103 [INFO] Capturing request: https://www.atomsportv520.top/cdn-cgi/rum?
+2027-01-01 11:42:16,126 [INFO] Capturing request: https://www.atomsportv520.top/cdn-cgi/rum?
+2027-01-01 11:42:16,226 [INFO] Capturing request: https://teletv15.top/load/yayinlink.php?id=s-sport
+2027-01-01 11:42:16,228 [INFO] Capturing response: https://www.atomsportv520.top/cdn-cgi/rum? 204 
+2027-01-01 11:42:16,229 [INFO] Capturing request: https://www.atomsportv520.top/favicon.ico
+2027-01-01 11:42:16,263 [INFO] Capturing response: https://www.atomsportv520.top/favicon.ico 200 
+2027-01-01 11:42:16,283 [INFO] Capturing response: https://www.atomsportv520.top/cdn-cgi/rum? 204 
+2027-01-01 11:42:16,395 [INFO] Capturing response: https://teletv15.top/load/yayinlink.php?id=s-sport 200 
+2027-01-01 11:42:16,546 [INFO] Capturing request: https://www.atomsportv520.top/assets/img/player/player_logo_6a87a2e2eecc5.png
+2027-01-01 11:42:16,555 [INFO] Capturing request: https://g1b.kdjfdsdfks.help//ss/tracks-v1a1/mono.m3u8
+2027-01-01 11:42:16,665 [INFO] Capturing response: https://www.atomsportv520.top/assets/img/player/player_logo_6a87a2e2eecc5.png 304 
+2027-01-01 11:42:16,728 [INFO] Capturing response: https://g1b.kdjfdsdfks.help//ss/tracks-v1a1/mono.m3u8 200 
+2027-01-01 11:42:16,879 [INFO] Capturing request: https://tr.kdjfdsdfks.help/ss/tracks-v1a1/2027/01/01/11/41/57-05000.jpg
+2027-01-01 11:42:17,410 [INFO] Capturing response: https://tr.kdjfdsdfks.help/ss/tracks-v1a1/2027/01/01/11/41/57-05000.jpg 200 
+2027-01-01 11:42:17,583 [INFO] Capturing request: https://tr.kdjfdsdfks.help/ss/tracks-v1a1/2027/01/01/11/42/02-05000.jpg
+2027-01-01 11:42:18,131 [INFO] Capturing response: https://tr.kdjfdsdfks.help/ss/tracks-v1a1/2027/01/01/11/42/02-05000.jpg 200 
+2027-01-01 11:42:18,371 [INFO] Capturing request: https://tr.kdjfdsdfks.help/ss/tracks-v1a1/2027/01/01/11/42/07-05000.jpg
+2027-01-01 11:42:18,841 [INFO] Capturing response: https://tr.kdjfdsdfks.help/ss/tracks-v1a1/2027/01/01/11/42/07-05000.jpg 200 
+2027-01-01 11:42:19,151 [INFO]   ✅ M3U8 bulundu: https://g1b.kdjfdsdfks.help//ss/tracks-v1a1/mono.m3u8
+2027-01-01 11:42:20,151 [INFO] 
+[9/24]
+2027-01-01 11:42:20,151 [INFO] 🔍 S Sport 2 → https://www.atomsportv520.top/matches?id=s-sport-2
+2027-01-01 11:42:20,261 [INFO] Capturing request: https://www.atomsportv520.top/matches?id=s-sport-2
+2027-01-01 11:42:20,289 [INFO] Capturing response: https://www.atomsportv520.top/matches?id=s-sport-2 200 
+2027-01-01 11:42:20,299 [INFO] Capturing request: https://www.atomsportv520.top/cdn-cgi/rum?
+2027-01-01 11:42:20,320 [INFO] Capturing request: https://www.atomsportv520.top/cdn-cgi/rum?
+2027-01-01 11:42:20,413 [INFO] Capturing request: https://teletv15.top/load/yayinlink.php?id=s-sport-2
+2027-01-01 11:42:20,421 [INFO] Capturing request: https://www.atomsportv520.top/favicon.ico
+2027-01-01 11:42:20,431 [INFO] Capturing response: https://www.atomsportv520.top/cdn-cgi/rum? 204 
+2027-01-01 11:42:20,437 [INFO] Capturing response: https://www.atomsportv520.top/cdn-cgi/rum? 204 
+2027-01-01 11:42:20,458 [INFO] Capturing response: https://www.atomsportv520.top/favicon.ico 200 
+2027-01-01 11:42:20,595 [INFO] Capturing response: https://teletv15.top/load/yayinlink.php?id=s-sport-2 200 
+2027-01-01 11:42:20,706 [INFO] Capturing request: https://www.atomsportv520.top/assets/img/player/player_logo_6a87a2e2eecc5.png
+2027-01-01 11:42:20,715 [INFO] Capturing request: https://g1b.kdjfdsdfks.help//ss2/tracks-v1a1/mono.m3u8
+2027-01-01 11:42:20,825 [INFO] Capturing response: https://www.atomsportv520.top/assets/img/player/player_logo_6a87a2e2eecc5.png 304 
+2027-01-01 11:42:20,892 [INFO] Capturing response: https://g1b.kdjfdsdfks.help//ss2/tracks-v1a1/mono.m3u8 200 
+2027-01-01 11:42:21,002 [INFO] Capturing request: https://tr.kdjfdsdfks.help/ss2/tracks-v1a1/2027/01/01/11/41/52-05000.jpg
+2027-01-01 11:42:21,917 [INFO] Capturing response: https://tr.kdjfdsdfks.help/ss2/tracks-v1a1/2027/01/01/11/41/52-05000.jpg 200 
+2027-01-01 11:42:22,130 [INFO] Capturing request: https://tr.kdjfdsdfks.help/ss2/tracks-v1a1/2027/01/01/11/41/57-05000.jpg
+2027-01-01 11:42:22,762 [INFO] Capturing response: https://tr.kdjfdsdfks.help/ss2/tracks-v1a1/2027/01/01/11/41/57-05000.jpg 200 
+2027-01-01 11:42:22,986 [INFO] Capturing request: https://tr.kdjfdsdfks.help/ss2/tracks-v1a1/2027/01/01/11/42/02-05000.jpg
+2027-01-01 11:42:23,341 [INFO]   ✅ M3U8 bulundu: https://g1b.kdjfdsdfks.help//ss2/tracks-v1a1/mono.m3u8
+2027-01-01 11:42:23,527 [INFO] Capturing response: https://tr.kdjfdsdfks.help/ss2/tracks-v1a1/2027/01/01/11/42/02-05000.jpg 200 
+2027-01-01 11:42:24,341 [INFO] 
+[10/24]
+2027-01-01 11:42:24,341 [INFO] 🔍 A Spor → https://www.atomsportv520.top/matches?id=a-spor
+2027-01-01 11:42:24,452 [INFO] Capturing request: https://www.atomsportv520.top/matches?id=a-spor
+2027-01-01 11:42:24,478 [INFO] Capturing response: https://www.atomsportv520.top/matches?id=a-spor 200 
+2027-01-01 11:42:24,486 [INFO] Capturing request: https://www.atomsportv520.top/cdn-cgi/rum?
+2027-01-01 11:42:24,505 [INFO] Capturing request: https://www.atomsportv520.top/cdn-cgi/rum?
+2027-01-01 11:42:24,603 [INFO] Capturing request: https://teletv15.top/load/yayinlink.php?id=a-spor
+2027-01-01 11:42:24,610 [INFO] Capturing request: https://www.atomsportv520.top/favicon.ico
+2027-01-01 11:42:24,619 [INFO] Capturing response: https://www.atomsportv520.top/cdn-cgi/rum? 204 
+2027-01-01 11:42:24,625 [INFO] Capturing response: https://www.atomsportv520.top/cdn-cgi/rum? 204 
+2027-01-01 11:42:24,642 [INFO] Capturing response: https://www.atomsportv520.top/favicon.ico 200 
+2027-01-01 11:42:24,773 [INFO] Capturing response: https://teletv15.top/load/yayinlink.php?id=a-spor 200 
+2027-01-01 11:42:24,924 [INFO] Capturing request: https://www.atomsportv520.top/assets/img/player/player_logo_6a87a2e2eecc5.png
+2027-01-01 11:42:24,932 [INFO] Capturing request: https://g1b.kdjfdsdfks.help//aspor/tracks-v1a1/mono.m3u8
+2027-01-01 11:42:25,044 [INFO] Capturing response: https://www.atomsportv520.top/assets/img/player/player_logo_6a87a2e2eecc5.png 304 
+2027-01-01 11:42:25,077 [INFO] Capturing response: https://g1b.kdjfdsdfks.help//aspor/tracks-v1a1/mono.m3u8 200 
+2027-01-01 11:42:25,227 [INFO] Capturing request: https://tr.kdjfdsdfks.help/aspor/tracks-v1a1/2027/01/01/11/41/05-05280.jpg
+2027-01-01 11:42:26,488 [INFO] Capturing response: https://tr.kdjfdsdfks.help/aspor/tracks-v1a1/2027/01/01/11/41/05-05280.jpg 200 
+2027-01-01 11:42:27,527 [INFO]   ✅ M3U8 bulundu: https://g1b.kdjfdsdfks.help//aspor/tracks-v1a1/mono.m3u8
+2027-01-01 11:42:28,527 [INFO] 
+[11/24]
+2027-01-01 11:42:28,527 [INFO] 🔍 trt-spor → https://www.atomsportv520.top/matches?id=trt-spor
+2027-01-01 11:42:28,637 [INFO] Capturing request: https://www.atomsportv520.top/matches?id=trt-spor
+2027-01-01 11:42:28,664 [INFO] Capturing response: https://www.atomsportv520.top/matches?id=trt-spor 200 
+2027-01-01 11:42:28,673 [INFO] Capturing request: https://www.atomsportv520.top/cdn-cgi/rum?
+2027-01-01 11:42:28,698 [INFO] Capturing request: https://www.atomsportv520.top/cdn-cgi/rum?
+2027-01-01 11:42:28,796 [INFO] Capturing request: https://teletv15.top/load/yayinlink.php?id=trt-spor
+2027-01-01 11:42:28,800 [INFO] Capturing request: https://www.atomsportv520.top/favicon.ico
+2027-01-01 11:42:28,809 [INFO] Capturing response: https://www.atomsportv520.top/cdn-cgi/rum? 204 
+2027-01-01 11:42:28,815 [INFO] Capturing response: https://www.atomsportv520.top/cdn-cgi/rum? 204 
+2027-01-01 11:42:28,831 [INFO] Capturing response: https://www.atomsportv520.top/favicon.ico 200 
+2027-01-01 11:42:28,994 [INFO] Capturing response: https://teletv15.top/load/yayinlink.php?id=trt-spor 200 
+2027-01-01 11:42:29,105 [INFO] Capturing request: https://www.atomsportv520.top/assets/img/player/player_logo_6a87a2e2eecc5.png
+2027-01-01 11:42:29,113 [INFO] Capturing request: https://g1b.kdjfdsdfks.help//trtspor/tracks-v1a1/mono.m3u8
+2027-01-01 11:42:29,227 [INFO] Capturing response: https://www.atomsportv520.top/assets/img/player/player_logo_6a87a2e2eecc5.png 304 
+2027-01-01 11:42:29,283 [INFO] Capturing response: https://g1b.kdjfdsdfks.help//trtspor/tracks-v1a1/mono.m3u8 200 
+2027-01-01 11:42:29,393 [INFO] Capturing request: https://tr.kdjfdsdfks.help/trtspor/tracks-v1a1/2027/01/01/11/42/16-05000.jpg
+2027-01-01 11:42:30,887 [INFO] Capturing response: https://tr.kdjfdsdfks.help/trtspor/tracks-v1a1/2027/01/01/11/42/16-05000.jpg 200 
+2027-01-01 11:42:31,328 [INFO] Capturing request: https://tr.kdjfdsdfks.help/trtspor/tracks-v1a1/2027/01/01/11/42/21-05000.jpg
+2027-01-01 11:42:31,715 [INFO]   ✅ M3U8 bulundu: https://g1b.kdjfdsdfks.help//trtspor/tracks-v1a1/mono.m3u8
+2027-01-01 11:42:32,716 [INFO] 
+[12/24]
+2027-01-01 11:42:32,716 [INFO] 🔍 trt-yildiz → https://www.atomsportv520.top/matches?id=trt-yildiz
+2027-01-01 11:42:32,817 [INFO] Capturing response: https://tr.kdjfdsdfks.help/trtspor/tracks-v1a1/2027/01/01/11/42/21-05000.jpg 200 
+2027-01-01 11:42:32,828 [INFO] Capturing request: https://www.atomsportv520.top/matches?id=trt-yildiz
+2027-01-01 11:42:32,859 [INFO] Capturing response: https://www.atomsportv520.top/matches?id=trt-yildiz 200 
+2027-01-01 11:42:32,875 [INFO] Capturing request: https://www.atomsportv520.top/cdn-cgi/rum?
+2027-01-01 11:42:32,897 [INFO] Capturing request: https://www.atomsportv520.top/cdn-cgi/rum?
+2027-01-01 11:42:33,003 [INFO] Capturing request: https://www.atomsportv520.top/favicon.ico
+2027-01-01 11:42:33,004 [INFO] Capturing request: https://teletv15.top/load/yayinlink.php?id=trt-yildiz
+2027-01-01 11:42:33,014 [INFO] Capturing response: https://www.atomsportv520.top/cdn-cgi/rum? 204 
+2027-01-01 11:42:33,023 [INFO] Capturing response: https://www.atomsportv520.top/cdn-cgi/rum? 204 
+2027-01-01 11:42:33,035 [INFO] Capturing response: https://www.atomsportv520.top/favicon.ico 200 
+2027-01-01 11:42:33,083 [INFO] 127.0.0.1:44176: ProtocolException("Error in HTTP connection: Http2ZombieException('Connection or stream already dead: 1798803752.9838638, False')")
+2027-01-01 11:42:33,170 [INFO] Capturing response: https://teletv15.top/load/yayinlink.php?id=trt-yildiz 200 
+2027-01-01 11:42:33,808 [INFO] Capturing request: https://streamsport365.com/cinema
+2027-01-01 11:42:34,082 [INFO] Capturing response: https://streamsport365.com/cinema 200 
+2027-01-01 11:42:45,520 [INFO] Capturing request: https://update.googleapis.com/service/update2/json?cup2key=ML-DSA-44-16:wps4t5yDxpTktarflJH4EIKXIdH_zd47k9IjRIorlQM&cup2hreq=69a716b740e3e5e3c165147624480ae420d422bb66f18fb9051a1d0235953254
+2027-01-01 11:42:45,585 [INFO] Capturing response: https://update.googleapis.com/service/update2/json?cup2key=ML-DSA-44-16:wps4t5yDxpTktarflJH4EIKXIdH_zd47k9IjRIorlQM&cup2hreq=69a716b740e3e5e3c165147624480ae420d422bb66f18fb9051a1d0235953254 200 
+2027-01-01 11:42:45,594 [INFO] Capturing request: http://edgedl.me.gvt1.com/edgedl/diffgen-puffin/gcmjkmgdlgnkkcocmoeiminaijmmjnii/a6e9575c5e7f088beab6d591b3d12d74dd41188d08404c11e63229baa5ccccbf
+2027-01-01 11:42:45,662 [INFO] Capturing response: http://edgedl.me.gvt1.com/edgedl/diffgen-puffin/gcmjkmgdlgnkkcocmoeiminaijmmjnii/a6e9575c5e7f088beab6d591b3d12d74dd41188d08404c11e63229baa5ccccbf 200 OK
+2027-01-01 11:42:45,687 [INFO] Capturing request: https://update.googleapis.com/service/update2/json
+2027-01-01 11:42:45,749 [INFO] Capturing response: https://update.googleapis.com/service/update2/json 200 
+2027-01-01 11:42:45,792 [INFO] Capturing request: http://edgedl.me.gvt1.com/edgedl/release2/chrome_component/adazeky2wfzp53to3qzsm5y6aklq_11037/hfnkpimlhhgieaddgfemjhofmfblmnib_11037_all_p6nphoiotzjm6zipuunxnovvje.crx3
+2027-01-01 11:42:45,874 [INFO] Capturing response: http://edgedl.me.gvt1.com/edgedl/release2/chrome_component/adazeky2wfzp53to3qzsm5y6aklq_11037/hfnkpimlhhgieaddgfemjhofmfblmnib_11037_all_p6nphoiotzjm6zipuunxnovvje.crx3 200 OK
+2027-01-01 11:42:45,950 [INFO] Capturing request: https://update.googleapis.com/service/update2/json
+2027-01-01 11:42:46,014 [INFO] Capturing response: https://update.googleapis.com/service/update2/json 200 
+2027-01-01 11:43:06,206 [WARNING]   ❌ trt-yildiz için M3U8 bulunamadı
+2027-01-01 11:43:07,206 [INFO] 
+[13/24]
+2027-01-01 11:43:07,206 [INFO] 🔍 trt-1 → https://www.atomsportv520.top/matches?id=trt-1
+2027-01-01 11:43:07,361 [INFO] Capturing request: https://www.atomsportv520.top/matches?id=trt-1
+2027-01-01 11:43:07,533 [INFO] Capturing response: https://www.atomsportv520.top/matches?id=trt-1 200 
+2027-01-01 11:43:07,543 [INFO] Capturing request: https://www.atomsportv520.top/cdn-cgi/rum?
+2027-01-01 11:43:07,563 [INFO] Capturing request: https://www.atomsportv520.top/cdn-cgi/rum?
+2027-01-01 11:43:07,663 [INFO] Capturing response: https://www.atomsportv520.top/cdn-cgi/rum? 204 
+2027-01-01 11:43:07,666 [INFO] Capturing request: https://www.atomsportv520.top/favicon.ico
+2027-01-01 11:43:07,698 [INFO] Capturing response: https://www.atomsportv520.top/favicon.ico 200 
+2027-01-01 11:43:07,706 [INFO] Capturing request: https://teletv15.top/load/yayinlink.php?id=trt-1
+2027-01-01 11:43:07,720 [INFO] Capturing response: https://www.atomsportv520.top/cdn-cgi/rum? 204 
+2027-01-01 11:43:07,876 [INFO] Capturing response: https://teletv15.top/load/yayinlink.php?id=trt-1 200 
+2027-01-01 11:43:08,028 [INFO] Capturing request: https://www.atomsportv520.top/assets/img/player/player_logo_6a87a2e2eecc5.png
+2027-01-01 11:43:08,079 [INFO] Capturing request: https://g1b.kdjfdsdfks.help//trt1/tracks-v1a1/mono.m3u8
+2027-01-01 11:43:08,149 [INFO] Capturing response: https://www.atomsportv520.top/assets/img/player/player_logo_6a87a2e2eecc5.png 304 
+2027-01-01 11:43:08,268 [INFO] Capturing response: https://g1b.kdjfdsdfks.help//trt1/tracks-v1a1/mono.m3u8 200 
+2027-01-01 11:43:08,452 [INFO] Capturing request: https://tr.kdjfdsdfks.help/trt1/tracks-v1a1/2027/01/01/11/42/49-06000.jpg
+2027-01-01 11:43:09,544 [INFO] Capturing response: https://tr.kdjfdsdfks.help/trt1/tracks-v1a1/2027/01/01/11/42/49-06000.jpg 200 
+2027-01-01 11:43:09,836 [INFO] Capturing request: https://tr.kdjfdsdfks.help/trt1/tracks-v1a1/2027/01/01/11/42/55-06000.jpg
+2027-01-01 11:43:10,584 [INFO]   ✅ M3U8 bulundu: https://g1b.kdjfdsdfks.help//trt1/tracks-v1a1/mono.m3u8
+2027-01-01 11:43:10,867 [INFO] Capturing response: https://tr.kdjfdsdfks.help/trt1/tracks-v1a1/2027/01/01/11/42/55-06000.jpg 200 
+2027-01-01 11:43:11,157 [INFO] Capturing request: https://tr.kdjfdsdfks.help/trt1/tracks-v1a1/2027/01/01/11/43/01-06000.jpg
+2027-01-01 11:43:11,584 [INFO] 
+[14/24]
+2027-01-01 11:43:11,584 [INFO] 🔍 tabii → https://www.atomsportv520.top/matches?id=tabii
+2027-01-01 11:43:11,696 [INFO] Capturing request: https://www.atomsportv520.top/matches?id=tabii
+2027-01-01 11:43:11,869 [INFO] Capturing response: https://www.atomsportv520.top/matches?id=tabii 200 
+2027-01-01 11:43:11,885 [INFO] Capturing request: https://www.atomsportv520.top/cdn-cgi/rum?
+2027-01-01 11:43:11,904 [INFO] Capturing request: https://www.atomsportv520.top/cdn-cgi/rum?
+2027-01-01 11:43:12,002 [INFO] Capturing request: https://teletv15.top/load/yayinlink.php?id=tabii
+2027-01-01 11:43:12,009 [INFO] Capturing request: https://www.atomsportv520.top/favicon.ico
+2027-01-01 11:43:12,012 [INFO] Capturing response: https://www.atomsportv520.top/cdn-cgi/rum? 204 
+2027-01-01 11:43:12,043 [INFO] Capturing response: https://www.atomsportv520.top/favicon.ico 200 
+2027-01-01 11:43:12,064 [INFO] Capturing response: https://www.atomsportv520.top/cdn-cgi/rum? 204 
+2027-01-01 11:43:12,180 [INFO] Capturing response: https://teletv15.top/load/yayinlink.php?id=tabii 200 
+2027-01-01 11:43:12,262 [INFO] Capturing response: https://tr.kdjfdsdfks.help/trt1/tracks-v1a1/2027/01/01/11/43/01-06000.jpg 200 
+2027-01-01 11:43:12,375 [INFO] 127.0.0.1:44264: ProtocolException("Error in HTTP connection: Http2ZombieException('Connection or stream already dead: 1798803792.3747308, False')")
+2027-01-01 11:43:12,745 [INFO] Capturing request: https://streamsport365.com/cinema
+2027-01-01 11:43:13,019 [INFO] Capturing response: https://streamsport365.com/cinema 200 
+2027-01-01 11:43:45,133 [WARNING]   ❌ tabii için M3U8 bulunamadı
+2027-01-01 11:43:46,134 [INFO] 
+[15/24]
+2027-01-01 11:43:46,134 [INFO] 🔍 tabii1 → https://www.atomsportv520.top/matches?id=tabii1
+2027-01-01 11:43:46,245 [INFO] Capturing request: https://www.atomsportv520.top/matches?id=tabii1
+2027-01-01 11:43:46,280 [INFO] Capturing response: https://www.atomsportv520.top/matches?id=tabii1 200 
+2027-01-01 11:43:46,289 [INFO] Capturing request: https://www.atomsportv520.top/cdn-cgi/rum?
+2027-01-01 11:43:46,309 [INFO] Capturing request: https://www.atomsportv520.top/cdn-cgi/rum?
+2027-01-01 11:43:46,403 [INFO] Capturing request: https://teletv15.top/load/yayinlink.php?id=tabii1
+2027-01-01 11:43:46,409 [INFO] Capturing request: https://www.atomsportv520.top/favicon.ico
+2027-01-01 11:43:46,421 [INFO] Capturing response: https://www.atomsportv520.top/cdn-cgi/rum? 204 
+2027-01-01 11:43:46,425 [INFO] Capturing response: https://www.atomsportv520.top/cdn-cgi/rum? 204 
+2027-01-01 11:43:46,442 [INFO] Capturing response: https://www.atomsportv520.top/favicon.ico 200 
+2027-01-01 11:43:46,586 [INFO] Capturing response: https://teletv15.top/load/yayinlink.php?id=tabii1 200 
+2027-01-01 11:43:46,814 [INFO] Capturing request: https://streamsport365.com/cinema
+2027-01-01 11:43:47,096 [INFO] Capturing response: https://streamsport365.com/cinema 200 
+2027-01-01 11:44:19,549 [WARNING]   ❌ tabii1 için M3U8 bulunamadı
+2027-01-01 11:44:20,549 [INFO] 
+[16/24]
+2027-01-01 11:44:20,550 [INFO] 🔍 tabii2 → https://www.atomsportv520.top/matches?id=tabii2
+2027-01-01 11:44:20,665 [INFO] Capturing request: https://www.atomsportv520.top/matches?id=tabii2
+2027-01-01 11:44:21,361 [INFO] Capturing response: https://www.atomsportv520.top/matches?id=tabii2 200 
+2027-01-01 11:44:21,371 [INFO] Capturing request: https://www.atomsportv520.top/cdn-cgi/rum?
+2027-01-01 11:44:21,393 [INFO] Capturing request: https://www.atomsportv520.top/cdn-cgi/rum?
+2027-01-01 11:44:21,486 [INFO] Capturing request: https://teletv15.top/load/yayinlink.php?id=tabii2
+2027-01-01 11:44:21,489 [INFO] Capturing response: https://www.atomsportv520.top/cdn-cgi/rum? 204 
+2027-01-01 11:44:21,498 [INFO] Capturing request: https://www.atomsportv520.top/favicon.ico
+2027-01-01 11:44:21,533 [INFO] Capturing response: https://www.atomsportv520.top/favicon.ico 200 
+2027-01-01 11:44:21,552 [INFO] Capturing response: https://www.atomsportv520.top/cdn-cgi/rum? 204 
+2027-01-01 11:44:21,668 [INFO] Capturing response: https://teletv15.top/load/yayinlink.php?id=tabii2 200 
+2027-01-01 11:44:21,896 [INFO] Capturing request: https://streamsport365.com/cinema
+2027-01-01 11:44:22,179 [INFO] Capturing response: https://streamsport365.com/cinema 200 
+2027-01-01 11:44:54,617 [WARNING]   ❌ tabii2 için M3U8 bulunamadı
+2027-01-01 11:44:55,617 [INFO] 
+[17/24]
+2027-01-01 11:44:55,618 [INFO] 🔍 tabii3 → https://www.atomsportv520.top/matches?id=tabii3
+2027-01-01 11:44:55,729 [INFO] Capturing request: https://www.atomsportv520.top/matches?id=tabii3
+2027-01-01 11:44:55,764 [INFO] Capturing response: https://www.atomsportv520.top/matches?id=tabii3 200 
+2027-01-01 11:44:55,773 [INFO] Capturing request: https://www.atomsportv520.top/cdn-cgi/rum?
+2027-01-01 11:44:55,793 [INFO] Capturing request: https://www.atomsportv520.top/cdn-cgi/rum?
+2027-01-01 11:44:55,889 [INFO] Capturing request: https://teletv15.top/load/yayinlink.php?id=tabii3
+2027-01-01 11:44:55,898 [INFO] Capturing request: https://www.atomsportv520.top/favicon.ico
+2027-01-01 11:44:55,905 [INFO] Capturing response: https://www.atomsportv520.top/cdn-cgi/rum? 204 
+2027-01-01 11:44:55,910 [INFO] Capturing response: https://www.atomsportv520.top/cdn-cgi/rum? 204 
+2027-01-01 11:44:55,932 [INFO] Capturing response: https://www.atomsportv520.top/favicon.ico 200 
+2027-01-01 11:44:56,072 [INFO] Capturing response: https://teletv15.top/load/yayinlink.php?id=tabii3 200 
+2027-01-01 11:44:56,299 [INFO] Capturing request: https://streamsport365.com/cinema
+2027-01-01 11:44:56,581 [INFO] Capturing response: https://streamsport365.com/cinema 200 
+2027-01-01 11:45:29,015 [WARNING]   ❌ tabii3 için M3U8 bulunamadı
+2027-01-01 11:45:30,015 [INFO] 
+[18/24]
+2027-01-01 11:45:30,016 [INFO] 🔍 tabii4 → https://www.atomsportv520.top/matches?id=tabii4
+2027-01-01 11:45:30,130 [INFO] Capturing request: https://www.atomsportv520.top/matches?id=tabii4
+2027-01-01 11:45:30,449 [INFO] Capturing response: https://www.atomsportv520.top/matches?id=tabii4 200 
+2027-01-01 11:45:30,457 [INFO] Capturing request: https://www.atomsportv520.top/cdn-cgi/rum?
+2027-01-01 11:45:30,484 [INFO] Capturing request: https://www.atomsportv520.top/cdn-cgi/rum?
+2027-01-01 11:45:30,579 [INFO] Capturing response: https://www.atomsportv520.top/cdn-cgi/rum? 204 
+2027-01-01 11:45:30,579 [INFO] Capturing request: https://teletv15.top/load/yayinlink.php?id=tabii4
+2027-01-01 11:45:30,586 [INFO] Capturing request: https://www.atomsportv520.top/favicon.ico
+2027-01-01 11:45:30,633 [INFO] Capturing response: https://www.atomsportv520.top/favicon.ico 200 
+2027-01-01 11:45:30,642 [INFO] Capturing response: https://www.atomsportv520.top/cdn-cgi/rum? 204 
+2027-01-01 11:45:30,745 [INFO] Capturing response: https://teletv15.top/load/yayinlink.php?id=tabii4 200 
+2027-01-01 11:45:30,971 [INFO] Capturing request: https://streamsport365.com/cinema
+2027-01-01 11:45:31,254 [INFO] Capturing response: https://streamsport365.com/cinema 200 
+2027-01-01 11:46:03,705 [WARNING]   ❌ tabii4 için M3U8 bulunamadı
+2027-01-01 11:46:04,705 [INFO] 
+[19/24]
+2027-01-01 11:46:04,706 [INFO] 🔍 tabii5 → https://www.atomsportv520.top/matches?id=tabii5
+2027-01-01 11:46:04,816 [INFO] Capturing request: https://www.atomsportv520.top/matches?id=tabii5
+2027-01-01 11:46:04,849 [INFO] Capturing response: https://www.atomsportv520.top/matches?id=tabii5 200 
+2027-01-01 11:46:04,857 [INFO] Capturing request: https://www.atomsportv520.top/cdn-cgi/rum?
+2027-01-01 11:46:04,876 [INFO] Capturing request: https://www.atomsportv520.top/cdn-cgi/rum?
+2027-01-01 11:46:04,972 [INFO] Capturing request: https://teletv15.top/load/yayinlink.php?id=tabii5
+2027-01-01 11:46:04,980 [INFO] Capturing request: https://www.atomsportv520.top/favicon.ico
+2027-01-01 11:46:04,989 [INFO] Capturing response: https://www.atomsportv520.top/cdn-cgi/rum? 204 
+2027-01-01 11:46:04,994 [INFO] Capturing response: https://www.atomsportv520.top/cdn-cgi/rum? 204 
+2027-01-01 11:46:05,011 [INFO] Capturing response: https://www.atomsportv520.top/favicon.ico 200 
+2027-01-01 11:46:05,147 [INFO] Capturing response: https://teletv15.top/load/yayinlink.php?id=tabii5 200 
+2027-01-01 11:46:05,373 [INFO] Capturing request: https://streamsport365.com/cinema
+2027-01-01 11:46:05,656 [INFO] Capturing response: https://streamsport365.com/cinema 200 
+2027-01-01 11:46:08,266 [INFO] 127.0.0.1:44250: HTTP/2 connection terminated by server: error code: 0, last stream id: 1, additional data: None
+2027-01-01 11:46:12,267 [INFO] 127.0.0.1:44264: HTTP/2 connection terminated by server: error code: 0, last stream id: 5, additional data: None
+2027-01-01 11:46:38,100 [WARNING]   ❌ tabii5 için M3U8 bulunamadı
+2027-01-01 11:46:39,101 [INFO] 
+[20/24]
+2027-01-01 11:46:39,101 [INFO] 🔍 tabii6 → https://www.atomsportv520.top/matches?id=tabii6
+2027-01-01 11:46:39,217 [INFO] Capturing request: https://www.atomsportv520.top/matches?id=tabii6
+2027-01-01 11:46:39,550 [INFO] Capturing response: https://www.atomsportv520.top/matches?id=tabii6 200 
+2027-01-01 11:46:39,559 [INFO] Capturing request: https://www.atomsportv520.top/cdn-cgi/rum?
+2027-01-01 11:46:39,581 [INFO] Capturing request: https://www.atomsportv520.top/cdn-cgi/rum?
+2027-01-01 11:46:39,675 [INFO] Capturing response: https://www.atomsportv520.top/cdn-cgi/rum? 204 
+2027-01-01 11:46:39,678 [INFO] Capturing request: https://teletv15.top/load/yayinlink.php?id=tabii6
+2027-01-01 11:46:39,687 [INFO] Capturing request: https://www.atomsportv520.top/favicon.ico
+2027-01-01 11:46:39,719 [INFO] Capturing response: https://www.atomsportv520.top/favicon.ico 200 
+2027-01-01 11:46:39,740 [INFO] Capturing response: https://www.atomsportv520.top/cdn-cgi/rum? 204 
+2027-01-01 11:46:39,848 [INFO] Capturing response: https://teletv15.top/load/yayinlink.php?id=tabii6 200 
+2027-01-01 11:46:40,075 [INFO] Capturing request: https://streamsport365.com/cinema
+2027-01-01 11:46:40,356 [INFO] Capturing response: https://streamsport365.com/cinema 200 
+2027-01-01 11:47:12,803 [WARNING]   ❌ tabii6 için M3U8 bulunamadı
+2027-01-01 11:47:13,803 [INFO] 
+[21/24]
+2027-01-01 11:47:13,803 [INFO] 🔍 Tivibu Spor 1 → https://www.atomsportv520.top/matches?id=tivibu-spor-1
+2027-01-01 11:47:13,916 [INFO] Capturing request: https://www.atomsportv520.top/matches?id=tivibu-spor-1
+2027-01-01 11:47:13,954 [INFO] Capturing response: https://www.atomsportv520.top/matches?id=tivibu-spor-1 200 
+2027-01-01 11:47:13,962 [INFO] Capturing request: https://www.atomsportv520.top/cdn-cgi/rum?
+2027-01-01 11:47:13,981 [INFO] Capturing request: https://www.atomsportv520.top/cdn-cgi/rum?
+2027-01-01 11:47:14,079 [INFO] Capturing request: https://teletv15.top/load/yayinlink.php?id=tivibu-spor-1
+2027-01-01 11:47:14,089 [INFO] Capturing request: https://www.atomsportv520.top/favicon.ico
+2027-01-01 11:47:14,095 [INFO] Capturing response: https://www.atomsportv520.top/cdn-cgi/rum? 204 
+2027-01-01 11:47:14,100 [INFO] Capturing response: https://www.atomsportv520.top/cdn-cgi/rum? 204 
+2027-01-01 11:47:14,126 [INFO] Capturing response: https://www.atomsportv520.top/favicon.ico 200 
+2027-01-01 11:47:14,258 [INFO] Capturing response: https://teletv15.top/load/yayinlink.php?id=tivibu-spor-1 200 
+2027-01-01 11:47:14,485 [INFO] Capturing request: https://streamsport365.com/cinema
+2027-01-01 11:47:14,768 [INFO] Capturing response: https://streamsport365.com/cinema 200 
+2027-01-01 11:47:47,206 [WARNING]   ❌ Tivibu Spor 1 için M3U8 bulunamadı
+2027-01-01 11:47:48,206 [INFO] 
+[22/24]
+2027-01-01 11:47:48,206 [INFO] 🔍 Tivibu Spor 2 → https://www.atomsportv520.top/matches?id=tivibu-spor-2
+2027-01-01 11:47:48,321 [INFO] Capturing request: https://www.atomsportv520.top/matches?id=tivibu-spor-2
+2027-01-01 11:47:48,622 [INFO] Capturing response: https://www.atomsportv520.top/matches?id=tivibu-spor-2 200 
+2027-01-01 11:47:48,631 [INFO] Capturing request: https://www.atomsportv520.top/cdn-cgi/rum?
+2027-01-01 11:47:48,653 [INFO] Capturing request: https://www.atomsportv520.top/cdn-cgi/rum?
+2027-01-01 11:47:48,750 [INFO] Capturing request: https://teletv15.top/load/yayinlink.php?id=tivibu-spor-2
+2027-01-01 11:47:48,757 [INFO] Capturing request: https://www.atomsportv520.top/favicon.ico
+2027-01-01 11:47:48,759 [INFO] Capturing response: https://www.atomsportv520.top/cdn-cgi/rum? 204 
+2027-01-01 11:47:48,814 [INFO] Capturing response: https://www.atomsportv520.top/cdn-cgi/rum? 204 
+2027-01-01 11:47:48,929 [INFO] Capturing response: https://teletv15.top/load/yayinlink.php?id=tivibu-spor-2 200 
+2027-01-01 11:47:49,155 [INFO] Capturing request: https://streamsport365.com/cinema
+2027-01-01 11:47:49,348 [INFO] Capturing response: https://www.atomsportv520.top/favicon.ico 200 
+2027-01-01 11:47:49,437 [INFO] Capturing response: https://streamsport365.com/cinema 200 
+2027-01-01 11:48:21,874 [WARNING]   ❌ Tivibu Spor 2 için M3U8 bulunamadı
+2027-01-01 11:48:22,874 [INFO] 
+[23/24]
+2027-01-01 11:48:22,875 [INFO] 🔍 Tivibu Spor 3 → https://www.atomsportv520.top/matches?id=tivibu-spor-3
+2027-01-01 11:48:22,986 [INFO] Capturing request: https://www.atomsportv520.top/matches?id=tivibu-spor-3
+2027-01-01 11:48:23,160 [INFO] Capturing response: https://www.atomsportv520.top/matches?id=tivibu-spor-3 200 
+2027-01-01 11:48:23,169 [INFO] Capturing request: https://www.atomsportv520.top/cdn-cgi/rum?
+2027-01-01 11:48:23,205 [INFO] Capturing request: https://www.atomsportv520.top/cdn-cgi/rum?
+2027-01-01 11:48:23,286 [INFO] Capturing response: https://www.atomsportv520.top/cdn-cgi/rum? 204 
+2027-01-01 11:48:23,295 [INFO] Capturing request: https://teletv15.top/load/yayinlink.php?id=tivibu-spor-3
+2027-01-01 11:48:23,311 [INFO] Capturing request: https://www.atomsportv520.top/favicon.ico
+2027-01-01 11:48:23,344 [INFO] Capturing response: https://www.atomsportv520.top/favicon.ico 200 
+2027-01-01 11:48:23,361 [INFO] Capturing response: https://www.atomsportv520.top/cdn-cgi/rum? 204 
+2027-01-01 11:48:23,856 [INFO] Capturing response: https://teletv15.top/load/yayinlink.php?id=tivibu-spor-3 200 
+2027-01-01 11:48:24,083 [INFO] Capturing request: https://streamsport365.com/cinema
+2027-01-01 11:48:24,365 [INFO] Capturing response: https://streamsport365.com/cinema 200 
+2027-01-01 11:48:56,432 [WARNING]   ❌ Tivibu Spor 3 için M3U8 bulunamadı
+2027-01-01 11:48:57,432 [INFO] 
+[24/24]
+2027-01-01 11:48:57,432 [INFO] 🔍 Tivibu Spor 4 → https://www.atomsportv520.top/matches?id=tivibu-spor-4
+2027-01-01 11:48:57,547 [INFO] Capturing request: https://www.atomsportv520.top/matches?id=tivibu-spor-4
+2027-01-01 11:48:57,729 [INFO] Capturing response: https://www.atomsportv520.top/matches?id=tivibu-spor-4 200 
+2027-01-01 11:48:57,737 [INFO] Capturing request: https://www.atomsportv520.top/cdn-cgi/rum?
+2027-01-01 11:48:57,763 [INFO] Capturing request: https://www.atomsportv520.top/cdn-cgi/rum?
+2027-01-01 11:48:57,854 [INFO] Capturing response: https://www.atomsportv520.top/cdn-cgi/rum? 204 
+2027-01-01 11:48:57,863 [INFO] Capturing request: https://teletv15.top/load/yayinlink.php?id=tivibu-spor-4
+2027-01-01 11:48:57,865 [INFO] Capturing request: https://www.atomsportv520.top/favicon.ico
+2027-01-01 11:48:57,897 [INFO] Capturing response: https://www.atomsportv520.top/favicon.ico 200 
+2027-01-01 11:48:57,920 [INFO] Capturing response: https://www.atomsportv520.top/cdn-cgi/rum? 204 
+2027-01-01 11:48:58,042 [INFO] Capturing response: https://teletv15.top/load/yayinlink.php?id=tivibu-spor-4 200 
+2027-01-01 11:48:58,268 [INFO] Capturing request: https://streamsport365.com/cinema
+2027-01-01 11:48:58,550 [INFO] Capturing response: https://streamsport365.com/cinema 200 
+2027-01-01 11:49:30,981 [WARNING]   ❌ Tivibu Spor 4 için M3U8 bulunamadı
+2027-01-01 11:49:32,070 [INFO] ✅ 12 kanal bulundu, playlist.m3u kaydedildi
